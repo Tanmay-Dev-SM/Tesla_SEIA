@@ -1,0 +1,33 @@
+.panel {
+  padding: 16px;
+  background: #020617;
+  border-radius: 8px;
+  border: 1px solid #1f2937;
+}
+
+.title {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  font-size: 13px;
+}
+
+.label {
+  color: #9ca3af;
+}
+
+.value {
+  font-size: 16px;
+}
+
+.placeholder {
+  font-size: 13px;
+  color: #9ca3af;
+  margin: 0;
+}

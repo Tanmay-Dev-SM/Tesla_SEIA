@@ -1,0 +1,58 @@
+.panel {
+  padding: 16px;
+  background: #020617;
+  border-radius: 8px;
+  border: 1px solid #1f2937;
+}
+
+.title {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.description {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  gap: 8px;
+}
+
+.label {
+  font-size: 14px;
+  flex: 1;
+}
+
+.input {
+  width: 80px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid #374151;
+  background: #020617;
+  color: #e5e7eb;
+  font-size: 14px;
+}
+
+.toggleRow {
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.manualButton {
+  margin-top: 8px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: 1px solid #4b5563;
+  background: #111827;
+  color: #e5e7eb;
+  font-size: 13px;
+  cursor: pointer;
+}
